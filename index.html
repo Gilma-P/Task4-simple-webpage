@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baked Bites</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">Baked Bites</div>
+    <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#contact" class="btn-nav">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+    <img src="cake.png" alt="Cake" class="hero-top-image">
+    <h1>A Treat for Every Occasion</h1>
+    <p class="motto">Try the Sweet Side of Life!</p>
+
+    <div class="taglines">
+        <p>Small cakes, big happiness.</p>
+        <p>Sweet moments start here.</p>
+        <p>Affordable sweetness for everyone.</p>
+        <p>Made with love, baked to perfection.</p>
+    </div>
+
+    <!-- ROTATING HERO BANNER -->
+    <div class="hero-banner">
+        <div class="carousel">
+            <img src="png.1.jpg" alt="Product 1" class="carousel-img active">
+            <img src="png.2.png" alt="Product 2" class="carousel-img">
+            <img src="png.3.jpg" alt="Product 3" class="carousel-img">
+            <img src="png.4.jpg" alt="Product 4" class="carousel-img">
+            <img src="png.5.jpg" alt="Product 5" class="carousel-img">
+        </div>
+    </div>
+
+    <a href="#contact" class="btn-primary">Order Now</a>
+</section>
+
+<!-- WHAT WE DO -->
+<section class="about">
+    <h2>What We Do</h2>
+    <p>
+        Baked Bites specializes in affordable personal cakes and sweet treats 
+        designed to make every celebration special. We believe everyone deserves 
+        delicious desserts without spending too much.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-box">
+        <h3>🎂 Personal Cakes</h3>
+        <p>Custom mini cakes perfect for birthdays and special surprises.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>🧁 Cupcakes & Treats</h3>
+        <p>Soft, delicious cupcakes baked fresh daily at affordable prices.</p>
+    </div>
+
+    <div class="service-box">
+        <h3>🎁 Sweet Gift Boxes</h3>
+        <p>Beautifully packed dessert boxes perfect for gifting loved ones.</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Order Details" required></textarea>
+        <button type="submit" class="btn-primary">Send Order</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Baked Bites | by Gilma Phiri | Try the Sweet Side of Life 💜</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
